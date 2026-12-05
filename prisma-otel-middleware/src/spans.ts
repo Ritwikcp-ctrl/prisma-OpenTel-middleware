@@ -11,7 +11,7 @@ import type {
 } from '@prisma/orm-framework/components/runtime';
 import type { DbSystem } from './types.js';
 
-export const PACKAGE_VERSION = '0.1.0';
+export const PACKAGE_VERSION = '0.1.1';
 export const DEFAULT_SERVICE_NAME = 'prisma';
 export const DEFAULT_MIDDLEWARE_NAME = 'opentelemetry-tracing';
 
