@@ -1,0 +1,75 @@
+{
+  "name": "@ritwikcp-ctrl/prisma-otel-middleware",
+  "version": "0.1.0",
+  "description": "Production-ready OpenTelemetry tracing middleware for Prisma 8 built on CrossFamilyMiddleware SPI and ADR 271 activity lifecycle",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ritwikcp-ctrl/prisma-OpenTel-middleware.git",
+    "directory": "prisma-otel-middleware"
+  },
+  "homepage": "https://github.com/Ritwikcp-ctrl/prisma-OpenTel-middleware#readme",
+  "bugs": {
+    "url": "https://github.com/Ritwikcp-ctrl/prisma-OpenTel-middleware/issues"
+  },
+  "author": "Ritwikcp-ctrl <su30rai213@gmail.com>",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:sqlite": "vitest run test/sqlite.integration.test.ts",
+    "test:postgres": "vitest run test/postgres.integration.test.ts"
+  },
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.9.0",
+    "@prisma/orm-framework": "^8.0.0-rc.28"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@opentelemetry/api": "~1.9.0",
+    "@opentelemetry/sdk-trace-base": "^2.12.0",
+    "@prisma/orm-family-sql": "8.0.0-rc.28",
+    "@prisma/orm-framework": "8.0.0-rc.28",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@prisma/orm-sqlite": "8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "8.0.0-rc.28",
+    "@prisma/orm-target-sqlite": "8.0.0-rc.28",
+    "@prisma/orm-toolchain": "8.0.0-rc.28",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.20.0",
+    "pg": "^8.22.0",
+    "temporal-polyfill": "^1.0.8",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "prisma",
+    "prisma-8",
+    "opentelemetry",
+    "otel",
+    "tracing",
+    "middleware",
+    "observability"
+  ],
+  "license": "MIT"
+}
