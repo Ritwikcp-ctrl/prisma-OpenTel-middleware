@@ -4,7 +4,7 @@ A production-ready OpenTelemetry tracing middleware package for **Prisma 8**, bu
 
 ## Repository Layout
 
-- [`prisma-otel-middleware/`](./prisma-otel-middleware) — The publishable npm package (`@ritwikcp-ctrl/prisma-otel-middleware`), including source, TypeScript build config, SQLite & PostgreSQL (PGlite) integration tests, and package README.
+- [`prisma-otel-middleware/`](./prisma-otel-middleware) — The publishable npm package (`@tejasdev/prisma-otel-middleware`), including source, TypeScript build config, SQLite & PostgreSQL (PGlite) integration tests, and package README.
 - [`IMPLEMENTATION_GUIDE.md`](./IMPLEMENTATION_GUIDE.md) — Detailed engineering notes covering architecture, Prisma 8 SPI alignment, design rationale, and references.
 
 ## Quick Commands

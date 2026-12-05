@@ -1,6 +1,6 @@
 # Prisma 8 OpenTelemetry Middleware — Implementation Report & Architecture Guide
 
-This document describes everything built for `@ritwikcp-ctrl/prisma-otel-middleware`, how each component was designed and verified against Prisma 8's actual runtime, which ground-truth references were used, and why each architectural decision was made.
+This document describes everything built for `@tejasdev/prisma-otel-middleware`, how each component was designed and verified against Prisma 8's actual runtime, which ground-truth references were used, and why each architectural decision was made.
 
 ---
 
