@@ -1,5 +1,5 @@
 {
-  "name": "prisam-orm-extension-OpenTel",
+  "name": "prisma-orm-extension-opentelemetry",
   "version": "0.1.2",
   "description": "Production-ready OpenTelemetry tracing middleware for Prisma 8 built on CrossFamilyMiddleware SPI and ADR 271 activity lifecycle",
   "type": "module",

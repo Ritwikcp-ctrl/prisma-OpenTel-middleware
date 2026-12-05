@@ -1,8 +1,8 @@
-# @tejasdev/prisma-otel-middleware
+# prisma-orm-extension-opentelemetry
 
 Production-ready OpenTelemetry tracing middleware for **Prisma 8**, built exclusively on Prisma 8's public `CrossFamilyMiddleware` SPI (`@prisma/orm-framework/components/runtime`) and the ADR 271 activity lifecycle (`activityStarted`, `activityEnded`, `activityFinalized`).
 
-Prisma 8 deliberately removed `@prisma/instrumentation` and legacy `$on` / `$use` event hooks in favor of composable runtime middleware. `@tejasdev/prisma-otel-middleware` fills that observability gap with zero private APIs, zero monkey-patching, and leak-free span tracking across **SQLite**, **PostgreSQL**, **MySQL**, **MariaDB**, and **MongoDB**.
+Prisma 8 deliberately removed `@prisma/instrumentation` and legacy `$on` / `$use` event hooks in favor of composable runtime middleware. `prisma-orm-extension-opentelemetry` fills that observability gap with zero private APIs, zero monkey-patching, and leak-free span tracking across **SQLite**, **PostgreSQL**, **MySQL**, **MariaDB**, and **MongoDB**.
 
 ---
 
@@ -21,7 +21,7 @@ Prisma 8 deliberately removed `@prisma/instrumentation` and legacy `$on` / `$use
 ## Installation
 
 ```bash
-npm install @tejasdev/prisma-otel-middleware @opentelemetry/api
+npm install prisma-orm-extension-opentelemetry @opentelemetry/api
 ```
 
 ### Peer Dependencies
@@ -44,7 +44,7 @@ Register `createOtelMiddleware(...)` **last** in your client's `middleware` arra
 ```typescript
 import sqlite from '@prisma/orm-sqlite/runtime';
 import { contractFromJson } from '@prisma/orm-sqlite/static';
-import { createOtelMiddleware } from '@tejasdev/prisma-otel-middleware';
+import { createOtelMiddleware } from 'prisma-orm-extension-opentelemetry';
 import type { Contract } from './contract.d.js';
 import contractJson from './contract.json' with { type: 'json' };
 
@@ -67,7 +67,7 @@ export const db = sqlite({
 import postgres from '@prisma/orm-postgres/runtime';
 import { contractFromJson } from '@prisma/orm-postgres/static';
 import { budgets, lints } from '@prisma/orm-postgres/family-runtime';
-import { createOtelMiddleware } from '@tejasdev/prisma-otel-middleware';
+import { createOtelMiddleware } from 'prisma-orm-extension-opentelemetry';
 import type { Contract } from './contract.d.js';
 import contractJson from './contract.json' with { type: 'json' };
 
@@ -93,7 +93,7 @@ Because `createOtelMiddleware()` omits `familyId` by default, it satisfies `Cros
 ```typescript
 import mongo from '@prisma/orm-mongo/runtime';
 import { contractFromJson } from '@prisma/orm-mongo/static';
-import { createOtelMiddleware } from '@tejasdev/prisma-otel-middleware';
+import { createOtelMiddleware } from 'prisma-orm-extension-opentelemetry';
 import type { Contract } from './contract.d.js';
 import contractJson from './contract.json' with { type: 'json' };
 
@@ -115,7 +115,7 @@ export const db = mongo({
 ## Configuration Options
 
 ```typescript
-import { createOtelMiddleware } from '@tejasdev/prisma-otel-middleware';
+import { createOtelMiddleware } from 'prisma-orm-extension-opentelemetry';
 
 const otelMiddleware = createOtelMiddleware({
   name: 'opentelemetry-tracing',
