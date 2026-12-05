@@ -1,5 +1,5 @@
 {
-  "name": "@ritwikcp-ctrl/prisma-otel-middleware",
+  "name": "@tejasdev/prisma-otel-middleware",
   "version": "0.1.0",
   "description": "Production-ready OpenTelemetry tracing middleware for Prisma 8 built on CrossFamilyMiddleware SPI and ADR 271 activity lifecycle",
   "type": "module",
